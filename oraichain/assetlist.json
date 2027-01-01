@@ -280,7 +280,6 @@
       "base": "cw20:orai10ldgzued6zjp0mkqwsv2mux3ml50l97c74x8sg",
       "name": "Airight",
       "display": "airi",
-      "coingecko_id": "airight",
       "symbol": "AIRI",
       "images": [
         {
@@ -309,7 +308,6 @@
       "address": "orai1lus0f0rhx8s03gdllx2n6vhkmf0536dv57wfge",
       "base": "cw20:orai1lus0f0rhx8s03gdllx2n6vhkmf0536dv57wfge",
       "name": "Oraix",
-      "coingecko_id": "oraidex",
       "display": "oraix",
       "symbol": "ORAIX",
       "images": [
@@ -615,7 +613,6 @@
       "name": "Och",
       "display": "och",
       "symbol": "OCH",
-      "coingecko_id": "och",
       "images": [
         {
           "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/oraichain/images/och.png"
